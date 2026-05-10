@@ -1,0 +1,72 @@
+[
+    {
+        "city": "Pune",
+        "temperature": 38,
+        "humidity": 85,
+        "weather": "heavy rain",
+        "wind_speed": 12
+    },
+    {
+        "city": "Mumbai",
+        "temperature": 32,
+        "humidity": 78,
+        "weather": "cloudy",
+        "wind_speed": 9
+    },
+    {
+        "city": "Delhi",
+        "temperature": 41,
+        "humidity": 40,
+        "weather": "clear sky",
+        "wind_speed": 7
+    },
+    {
+        "city": "Bangalore",
+        "temperature": 27,
+        "humidity": 65,
+        "weather": "light rain",
+        "wind_speed": 5
+    },
+    {
+        "city": "Chennai",
+        "temperature": 36,
+        "humidity": 82,
+        "weather": "humid",
+        "wind_speed": 11
+    },
+    {
+        "city": "Kolkata",
+        "temperature": 34,
+        "humidity": 88,
+        "weather": "storm",
+        "wind_speed": 15
+    },
+    {
+        "city": "Hyderabad",
+        "temperature": 33,
+        "humidity": 60,
+        "weather": "sunny",
+        "wind_speed": 6
+    },
+    {
+        "city": "Ahmedabad",
+        "temperature": 39,
+        "humidity": 50,
+        "weather": "hot",
+        "wind_speed": 8
+    },
+    {
+        "city": "Jaipur",
+        "temperature": 40,
+        "humidity": 35,
+        "weather": "dry",
+        "wind_speed": 10
+    },
+    {
+        "city": "Lucknow",
+        "temperature": 31,
+        "humidity": 72,
+        "weather": "moderate rain",
+        "wind_speed": 13
+    }
+]
